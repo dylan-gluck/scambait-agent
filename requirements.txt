@@ -1,0 +1,18 @@
+# Core web framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+
+# WebSocket handling
+websockets==12.0
+
+# Twilio SDK
+twilio==8.13.0
+
+# Environment variables
+python-dotenv==1.0.0
+
+# Form parsing (required by FastAPI for request.form())
+python-multipart==0.0.9
+
+# HTTP client (for health checks)
+httpx==0.26.0
